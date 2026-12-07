@@ -1,1 +1,1 @@
-Deriving the Einstein's coefficient
+Deriving Einstein's coefficient
